@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data — downloadable, see README
+data/
+
+# Model artefacts
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+samples/
+
+# OS / editor
+.DS_Store
+.vscode/
